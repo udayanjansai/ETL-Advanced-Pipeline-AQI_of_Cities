@@ -1,0 +1,7 @@
+metric,value
+city_highest_avg_pm2_5,bengaluru
+city_highest_avg_pm2_5_value,35.82293577981651
+city_highest_severity,bengaluru
+city_highest_severity_value,1913.045871559633
+hour_with_worst_avg_pm2_5,2
+hour_with_worst_avg_pm2_5_value,53.88
